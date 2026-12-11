@@ -1,0 +1,8 @@
+print sqrt(16);
+print floor(3.7);
+print len("hello");
+
+print "Enter a number:";
+var n = num(input());
+print "Square root:";
+print sqrt(n);
